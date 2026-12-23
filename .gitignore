@@ -49,3 +49,11 @@ config.bat
 .env.development.local
 .env.test.local
 .env.production.local
+
+# secrets (never commit)
+.env
+.env.*
+!.env.example
+access.md
+ACCESS.md
+serviceAccount*.json
